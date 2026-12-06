@@ -1028,3 +1028,29 @@ body { font-weight: 400; letter-spacing: 0.02em; }
     radial-gradient(ellipse 70% 9% at var(--sun-x) calc(var(--sun-y) + 1%), rgba(255,214,170,0.52) 0, rgba(255,214,170,0) 100%);
 }
 @media (max-width: 640px) { .hero-sun { --sun-r: 20px; } }
+
+/* avoid a flash of old colours while hero photos load (2026-12):
+   the fallback behind each photo is now a pale tone close to the photo itself,
+   and the generic .hero-bg no longer points at the retired abstract image. */
+.hero { background: #EEE9EC; }
+.hero-bg { background-image: none; }
+.hero.hero-dawn { background: #E9E2EA; }
+.hero.hero-match { background: #E8ECEF; }
+.hero.hero-match .hero-bg { background-image: url("hero-campus.jpg"); }
+
+/* dark mode: the hero cards stay light (photo behind), so keep light-mode text colours inside them (2026-12) */
+@media (prefers-color-scheme: dark) {
+  .hero-content {
+    --ink: #414042; --ink-body: #3A393B; --ink-soft: #6B6A6C; --navy: #2E2D2F; --navy-deep: #1E1D1F;
+    --heading: #414042; --teal: #414042; --teal-deep: #2B2A2C; --brand-deep: #8C7689; --brand-tint: #EFEBEC;
+    --line: #E3E0DD; color: #414042;
+  }
+  .hero-content .eyebrow, .hero.hero-match h1.eyebrow, .hero.hero-dawn .eyebrow { color: #6E5B6B; background: #EFEBEC; }
+  .hero-content .btn-primary { color: #fff; }
+  .hero-content .btn-ghost.btn-bloom:hover { color: #fff; }
+}
+/* top hero: the organisation statement in Mincho (2026-12) */
+.hero-about { font-family: var(--font-heading); font-weight: 500; letter-spacing: 0.04em; }
+.hero-about-link { font-weight: 700; }
+/* same statement style on the other two page heroes: About lede and MC hero lede in Mincho (2026-12) */
+.about-head .about-lede, .hero.hero-match p.lede { font-family: var(--font-heading); font-weight: 500; letter-spacing: 0.04em; }
