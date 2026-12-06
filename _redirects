@@ -4,10 +4,6 @@
 /research/*   /   302!
 /resources/*  /   302!
 
-# JAMS学会発表報告コラムは一時的に非公開（2026-11-29）。再公開する場合はこの行を削除し、
-# index.html/sitemap.xml/llms.txtにcolumn-02.htmlを再掲載する。
-/column-02.html   /   302!
-
 # MC導入のご相談ページのURLパス変更（2026-10-21、/business/ → /mc_practice/）
 # 大文字/MC_practice/宛のリンクはNetlifyが/mc_practice/へ自動で再リダイレクトするため、
 # 二重リダイレクトを避けてここでも最初から小文字へ転送する（2026-11-09修正）
