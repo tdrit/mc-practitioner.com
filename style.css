@@ -1058,3 +1058,6 @@ body { font-weight: 400; letter-spacing: 0.02em; }
 .contact-form-note { margin: 18px auto 0; max-width: 620px; }
 /* availability note directly under the 支援内容 heading (MC page) */
 .services-note { margin: -10px auto 18px; }
+/* top page about card without photo: centre the text block (2026-12) */
+.about-card { justify-content: center; text-align: center; padding: 26px 32px; }
+.about-card-text { align-items: center; }
