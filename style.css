@@ -1054,3 +1054,5 @@ body { font-weight: 400; letter-spacing: 0.02em; }
 .hero-about-link { font-weight: 700; }
 /* same statement style on the other two page heroes: About lede and MC hero lede in Mincho (2026-12) */
 .about-head .about-lede, .hero.hero-match p.lede { font-family: var(--font-heading); font-weight: 500; letter-spacing: 0.04em; }
+/* availability note under the contact form (MC page) */
+.contact-form-note { margin: 18px auto 0; max-width: 620px; }
