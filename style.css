@@ -1061,3 +1061,39 @@ body { font-weight: 400; letter-spacing: 0.02em; }
 /* top page about card without photo: centre the text block (2026-12) */
 .about-card { justify-content: center; text-align: center; padding: 26px 32px; }
 .about-card-text { align-items: center; }
+
+/* ==== brighter palette (2026-12): lilac + mint (logo gradient), sunrise for the About section ====
+   The sumi buttons / footer and greige backgrounds read as too dark. Light mode only.
+   - Actions: deep lilac #7A6478 (white text 5.3:1).
+   - Alternating bands and footer: pale mint #EEF5F2 / #E4EFEC from the logo gradient.
+   - Top page "RMC Labについて": sunrise peach #FBF2EC, echoing the hero photo. */
+@media not all and (prefers-color-scheme: dark) {
+  :root {
+    --paper: #FFFEFC; --paper-alt: #EEF5F2; --line: #E2E8E4;
+    --teal: #7A6478; --teal-deep: #67526A; --focus: #AB97A7;
+    --heading: #463E45; --ink: #3D3A3D; --ink-soft: #64636A; --brand-tint: #F3EDF2;
+  }
+  .site-footer { background: #E4EFEC; color: #4F5654; }
+  .site-footer-inner { color: #4F5654; }
+  .footer-main { border-bottom-color: rgba(79,122,112,.18); }
+  .footer-brand-en { color: #7A6478; }
+  .footer-brand-ja { color: #3D3A3D; }
+  .site-footer .footer-nav a { color: #3D3A3D; }
+  .site-footer .footer-bottom a { color: #5A6260; }
+  .site-footer .footer-nav a:hover, .site-footer .footer-bottom a:hover { color: #7A6478; }
+  #about.section.alt, #services.section.alt { background: #FBF2EC; }
+  /* service cards on the sunrise band: white with a lilac top rule, lifted by a soft shadow */
+  #services .service-card { background: #fff; border: none; border-top: 4px solid #AB97A7; box-shadow: 0 6px 18px rgba(122,100,120,.12); }
+  #services .pain-list li { background: #fff; box-shadow: 0 2px 8px rgba(122,100,120,.08); }
+  .section.alt.about-next { background: var(--paper); border-top: 1px solid var(--line); }
+  /* About page: sunrise instead of mint */
+  .page-about .section.alt { background: #FBF2EC; }
+  .page-about .section.alt.about-next { background: var(--paper); }
+  .page-about .site-footer { background: #F6EAE3; color: #5C5156; }
+  .page-about .site-footer-inner { color: #5C5156; }
+  .page-about .footer-main { border-bottom-color: rgba(134,103,127,.18); }
+  /* top page: white footer */
+  .page-top .site-footer, .page-mc .site-footer { background: var(--paper); border-top: 1px solid var(--line); color: #5A5158; }
+  .page-top .site-footer-inner, .page-mc .site-footer-inner { color: #5A5158; }
+  .page-top .footer-main, .page-mc .footer-main { border-bottom-color: var(--line); }
+}
