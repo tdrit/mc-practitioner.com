@@ -1081,7 +1081,7 @@ body { font-weight: 400; letter-spacing: 0.02em; }
   .site-footer .footer-nav a { color: #3D3A3D; }
   .site-footer .footer-bottom a { color: #5A6260; }
   .site-footer .footer-nav a:hover, .site-footer .footer-bottom a:hover { color: #7A6478; }
-  #about.section.alt, #services.section.alt { background: #FBF2EC; }
+  #about.section.alt, #services.section.alt, #results.section.alt, #contact.section.alt { background: #FBF2EC; }
   /* service cards on the sunrise band: white with a lilac top rule, lifted by a soft shadow */
   #services .service-card { background: #fff; border: none; border-top: 4px solid #AB97A7; box-shadow: 0 6px 18px rgba(122,100,120,.12); }
   #services .pain-list li { background: #fff; box-shadow: 0 2px 8px rgba(122,100,120,.08); }
